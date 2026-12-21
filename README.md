@@ -52,6 +52,27 @@
 | 🧊 **3D modellar va 3D sohalar** | Blender, SketchUp va CAD'da aniq o'lchamli 3D modellar |
 | 🎬 **AI videolar** | Eng kuchli AI vositalari bilan video va animatsiya yaratish |
 
+### 🔭 Ustida ishlayotgan sohalarim
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/AI%20agentlar-0ea5e9?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Noldan%20agentli%20AI-8b5cf6?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Tibbiy%20tasvirlar-ef4444?style=flat-square&logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/Katta%20ma%27lumotlar-10b981?style=flat-square&logo=apachespark&logoColor=white" />
+<img src="https://img.shields.io/badge/Sun%27iy%20yo%27ldosh%20ma%27lumotlari-f59e0b?style=flat-square&logo=googleearth&logoColor=white" />
+<img src="https://img.shields.io/badge/Real%20vaqt%20video%20AI-ec4899?style=flat-square&logo=obsstudio&logoColor=white" />
+
+</div>
+
+- 🧠 **Sun'iy intellekt va AI agentlar:** AI agentlar bilan ishlash va ularni qurish
+- 🤖 **Noldan agentli AI:** agentlarni noldan yaratish va agentic AI tizimlari bilan ishlash
+- ⚙️ **AI muhandisligi:** AI tizimlarini loyihalash, ishlab chiqish va ishga tushirish
+- 🩻 **Tibbiy tasvirlar:** rentgen va mikroskop tasvirlarini AI bilan tahlil qilish
+- 📚 **Juda katta ma'lumotlar va matnli ma'lumotlar:** katta hajmdagi ma'lumotlarni qayta ishlash va tahlil qilish
+- 🛰️ **Sun'iy yo'ldosh ma'lumotlari:** sun'iy yo'ldosh tasvirlari va ma'lumotlari bilan ishlash
+- 🎥 **Real vaqtdagi video AI:** kompyuterda videoni jonli ko'ra oladigan va tushunadigan sun'iy intellektlar qurish
+
 ### 🛠️ Texnologiyalar
 
 <div align="center">
