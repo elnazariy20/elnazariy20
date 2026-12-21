@@ -43,6 +43,7 @@
 
 ### 🏆 Yutuqlar
 
+- 👑 2026-yil "Yil talabasi" tanlovida SamDU bo'yicha 40 000 talaba orasida faxrli 1-o'rin
 - 🥇 Universitet dasturlash musobaqasida 1-o'rin
 - 🏅 ICPC 2025 (Toshkent) — jamoa bilan ishtirok
 - 🤖 Toshkentdagi AI hackathon (2026-yil aprel) — yuqori o'rinlar
