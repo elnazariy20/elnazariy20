@@ -23,6 +23,35 @@
 - 🧠 O'zbek tilidagi AI chatbotlar, kompyuter ko'rish va tibbiy tasvirlar ustida ishlayman
 - 🗣️ O'zbek · Русский · English
 
+### 🎯 Yo'nalishlarim
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Sun'iy%20intellekt%20dasturchi-0ea5e9?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/AI%20Agent%20muhandis-8b5cf6?style=for-the-badge&logo=robotframework&logoColor=white" />
+<img src="https://img.shields.io/badge/AI%20Engineering-10b981?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Agent%20Engineering-f59e0b?style=for-the-badge&logo=probot&logoColor=white" />
+<img src="https://img.shields.io/badge/Agentic%20AI%20Engineering-ef4444?style=for-the-badge&logo=anthropic&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Computer%20Vision-0891b2?style=for-the-badge&logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/Grafik%20dizayner-ec4899?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
+<img src="https://img.shields.io/badge/3D%20modellashtirish-f97316?style=for-the-badge&logo=blender&logoColor=white" />
+<img src="https://img.shields.io/badge/AI%20video-6366f1?style=for-the-badge&logo=youtube&logoColor=white" />
+
+</div>
+
+| Yo'nalish | Nimalar bilan shug'ullanaman |
+|---|---|
+| 🧠 **Sun'iy intellekt dasturchi** | Model, chatbot va AI mahsulotlarini yaratish, o'zbek tiliga moslashtirish |
+| 🤖 **AI Agent muhandis** | Vositalardan foydalanadigan, mustaqil ishlaydigan AI agentlar yaratish |
+| ⚙️ **AI Engineering** | AI tizimlarini ishlab chiqarishga tayyorlash: API, ma'lumotlar bazasi, joylashtirish |
+| 🕹️ **Agent Engineering** | Agent arxitekturasi, xotira, vositalar va ish jarayonlarini loyihalash |
+| 🚀 **Agentic AI Engineering** | Ko'p qadamli, o'zi qaror qabul qiladigan agentli tizimlar |
+| 👁️ **Computer Vision** | Tibbiy va sanoat tasvirlarini eng so'nggi dasturlar va modellar bilan tahlil qilish |
+| 🎨 **Grafik dizayner** | CorelDRAW, Photoshop kabi dasturlarda dizayn va chizmalar |
+| 🧊 **3D modellar va 3D sohalar** | Blender, SketchUp va CAD'da aniq o'lchamli 3D modellar |
+| 🎬 **AI videolar** | Eng kuchli AI vositalari bilan video va animatsiya yaratish |
+
 ### 🛠️ Texnologiyalar
 
 <div align="center">
