@@ -85,8 +85,11 @@
 
 | Loyiha | Tavsif | Holat |
 |---|---|---|
-| 🤖 **[Mashxura AI](https://mashxura.uz)** | O'zbek tilidagi full-stack AI chatbot platformasi (Next.js, Prisma, Neon PostgreSQL, NextAuth) | ✅ Ishlayapti |
-| 🦷 **DentAI** | Tish rentgen tasvirlarini AI orqali tahlil qilish | 🔧 Jarayonda |
+| 🤖 **[Mashxura AI](https://github.com/elnazariy20/mashxura-ai)** | O'zbek tilidagi AI chat platformasi: Next.js, Prisma, MySQL, Auth.js · [mashxura.uz](https://mashxura.uz) | ✅ Ishlayapti |
+| 🌐 **[Elnazariy portfolio](https://github.com/elnazariy20/elnazariy-portfolio)** | AI yordamchili, uch tilli shaxsiy sayt (kodi ochiq): Next.js, React, TypeScript · [elnazariy.uz](https://elnazariy.uz) | ✅ Ishlayapti |
+| 🦷 **[DentAI](https://github.com/elnazariy20/dentai)** | Tish rentgenini tahlil qiluvchi tadqiqot prototipi: PyTorch, FastAPI, React | 🔧 Jarayonda |
+| 🎤 **[NutqX](https://github.com/elnazariy20/nutqx)** | Bo'yin mushak signali, tebranish va ovozdan nutqni aniqlash tadqiqoti: ESP32, FastAPI, React | 🔧 Jarayonda |
+| 🔊 **[UzTTS](https://github.com/elnazariy20/uztts)** | O'zbek tili uchun ovozli dataset yig'ish platformasi: FastAPI, Next.js, PostgreSQL | ✅ Ishlayapti |
 | 🛒 **AI Sotuvchi** | Telegram va Instagram do'konlari uchun AI savdo boti | 🔧 Jarayonda |
 | 🎙️ **Ovozli tarjimon** | Oflayn real vaqtdagi O'zbek ↔ English tarjimon | ✅ Tayyor |
 | 🧠 **NeuroPlay o'yin** | EEG garnituradagi diqqat darajasi bilan boshqariladigan o'yin | ✅ Tayyor |
