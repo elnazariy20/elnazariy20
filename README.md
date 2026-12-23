@@ -24,7 +24,7 @@ I build AI products end to end: the model, the backend, the interface and the de
 | **[Jarvis](https://github.com/elnazariy20/jarvis)** | Voice assistant for Windows that can be interrupted mid-sentence, with 45 tools | Python, Whisper, Vosk |
 | **[NutqX](https://github.com/elnazariy20/nutqx)** | Research on speech from neck muscle signals, from sensor firmware to data platform | ESP32, FastAPI, React |
 
-**More code:** Orkestr (multi-agent skill for Claude Code) · Neyroformula-1 (game controlled by an EEG headset) · Sado (lip movement to voice) · [Robot and drone](https://github.com/elnazariy20/robot-dron) (ESP32, radar) · [UzTTS](https://github.com/elnazariy20/uztts) (Uzbek speech dataset) · [Portfolio site](https://github.com/elnazariy20/elnazariy-portfolio)
+**More code:** [Orkestr](https://github.com/elnazariy20/orkestr-skill) (multi-agent skill for Claude Code) · [Neyroformula-1](https://github.com/elnazariy20/neyroformula-1) (game controlled by an EEG headset) · [Sado](https://github.com/elnazariy20/sado) (lip movement to voice) · [Robot and drone](https://github.com/elnazariy20/robot-dron) (ESP32, radar) · [UzTTS](https://github.com/elnazariy20/uztts) (Uzbek speech dataset) · [Portfolio site](https://github.com/elnazariy20/elnazariy-portfolio)
 
 Code for live and commercial products is private. I am glad to walk through it in an interview.
 
